@@ -165,13 +165,14 @@ h3 { margin: 0 0 .3em; font-size: 1.15rem; }
 .desk .obj:hover .tag, .desk .obj:focus-visible .tag { opacity: 1; transform: none; }
 .name-card {
   position: absolute; left: 0; bottom: 0; width: 31%;
+  container-type: inline-size; 
   background: var(--paper); border: 2px solid var(--ink);
   opacity: 0; animation: fade .5s ease forwards .3s;
 }
 .name-main { padding: clamp(10px, 1.2vw, 18px) clamp(12px, 1.4vw, 20px); }
-.name-card .hello { margin: 0 0 6px; font-family: var(--font-deco); font-size: clamp(11px, .9vw, 13px); color: var(--accent-ink); text-transform: lowercase; }
-.name-card h1 { margin: 0; font-family: var(--font-title); font-weight: 800; font-size: clamp(22px, 2.6vw, 42px); line-height: 1; letter-spacing: -.02em; }
-.name-card .role { margin: 10px 0 0; font-family: var(--font-deco); font-size: clamp(11px, .9vw, 14px); text-transform: lowercase; }
+.name-card .hello { font-size: clamp(10px, 4.5cqw, 13px); }  
+.name-card h1     { font-size: clamp(16px, 10cqw, 42px); }    
+.name-card .role  { font-size: clamp(9px, 4.2cqw, 14px); }
 .name-card .role.empty { visibility: hidden; }
 .cells { display: grid; grid-template-columns: 1.3fr 1fr 1fr; border-top: 2px solid var(--ink); font-family: var(--font-mono); font-size: clamp(9px, .7vw, 11px); }
 .cells span { padding: 6px 10px; border-left: 1px solid var(--ink); }
