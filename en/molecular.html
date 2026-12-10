@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MoleculAR · Estefania Solanille</title>
+  <meta name="description" content="MoleculAR: an augmented reality app that turns handwritten chemical formulas into 3D molecules. Undergraduate thesis by Estefania Solanille.">
+  <link rel="alternate" hreflang="es" href="https://estefaniasolanille.github.io/molecular.html">
+  <link rel="alternate" hreflang="en" href="https://estefaniasolanille.github.io/en/molecular.html">
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://estefaniasolanille.github.io/en/molecular.html">
+  <meta property="og:title" content="MoleculAR · Estefania Solanille">
+  <meta property="og:description" content="MoleculAR: an augmented reality app that turns handwritten chemical formulas into 3D molecules. Undergraduate thesis by Estefania Solanille.">
+  <meta property="og:image" content="https://estefaniasolanille.github.io/img/og-portada.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono&family=Major+Mono+Display&family=Syne:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=66">
+</head>
+<body class="page-case theme-molecular">
+
+  <header class="topbar">
+    <a href="index.html" class="logo" aria-label="Estefania Solanille · Home"><svg class="logo-mark" viewBox="14 4 72 132" aria-hidden="true"><path class="guides" d="M20 40a30 30 0 1 0 60 0a30 30 0 1 0 -60 0 M20 100a30 30 0 1 0 60 0a30 30 0 1 0 -60 0 M11.89 62.00L88.11 18.00 M11.89 48.00L88.11 92.00 M6 10H94M6 40H94M6 70H94M6 100H94M6 130H94 M20 0V140M50 0V140M80 0V140"/><path class="lm e" pathLength="1" d="M75.98 25.00A30 30 0 1 0 24.02 55.00L75.98 25.00"/><path class="lm s" pathLength="1" d="M24.02 55.00L75.98 85.00A30 30 0 1 1 24.02 115.00"/></svg><span class="logo-full">Estefania Solanille</span></a>
+    <nav aria-label="Sections">
+      <a href="index.html#proyectos">Projects</a>
+      <a href="index.html#sobre-mi">About</a>
+      <a href="index.html#contacto">Contact</a>
+      <a class="lang" href="../molecular.html" hreflang="es" lang="es">Español</a>
+    </nav>
+  </header>
+
+  <main class="case-page">
+    <a class="back" href="index.html#proyectos">← Back to projects</a>
+
+    <header class="case-head">
+      <p class="eyebrow">Undergraduate thesis · Augmented reality app</p>
+      <h1>MoleculAR</h1>
+      <p class="lead">An app for high school students: point the camera at a formula handwritten in your notebook and the molecule appears in 3D, ready to rotate and explore.</p>
+      <div class="ficha">
+        <p class="ficha-title">Project details</p>
+        <dl class="ficha-fields">
+          <div><dt>Project</dt><dd>MoleculAR</dd></div>
+          <div><dt>Context</dt><dd>Undergraduate thesis · B.A. in Multimedia Design · UNLP · 2026</dd></div>
+          <div><dt>Team</dt><dd>Solo</dd></div>
+          <div><dt>Tech</dt><dd>Unity · Gemini · PubChem · Figma</dd></div>
+          <div><dt>Status</dt><dd>In progress</dd></div>
+        </dl>
+        <div class="ficha-checks"><span class="ficha-label">Type:</span><span class="check on">App</span><span class="check">Web</span><span class="check">Game</span><span class="check on">Augmented reality</span></div>
+        <div class="ficha-checks"><span class="ficha-label">I did:</span><span class="check on">Research</span><span class="check on">UX/UI</span><span class="check on">Development</span></div>
+      </div>
+    </header>
+
+    <figure class="taped reveal">
+      <video class="demo-video" src="../video/molecular-app.mp4?v=2" poster="../img/molecular/app-poster.webp" autoplay muted loop playsinline aria-label="A tour of MoleculAR: scanning CH4, the 3D molecule, the carbon card, the building table, trends and the dictionary"></video>
+      <figcaption>Scanning, 3D molecule, element card, building table, trends and dictionary</figcaption>
+    </figure>
+
+    <section class="case-block reveal">
+      <h2>The problem</h2>
+      <p>I always liked chemistry, but I found it hard: a formula like H₂O is an abstraction, and you have to imagine in 3D something you only see written in 2D. <span class="mark">I wanted to build the tool that would have helped me.</span></p>
+    </section>
+
+    <section class="reveal">
+      <h2 class="gallery-title">Every fact can be seen, not just read</h2>
+      <p class="gallery-lead">Tap a card and the molecule changes to show that concept.</p>
+      <div class="gallery three">
+        <figure class="taped"><img src="../img/molecular/app-estado.webp" alt="Methane in 3D with several small molecules floating around to represent the gas state" loading="lazy"><figcaption><strong>State:</strong> more molecules appear, floating like in a gas</figcaption></figure>
+        <figure class="taped"><img src="../img/molecular/app-enlaces.webp" alt="Methane in 3D with its four single bonds highlighted in blue" loading="lazy"><figcaption><strong>Bonds:</strong> the bonds are highlighted (4 single bonds in methane)</figcaption></figure>
+        <figure class="taped"><img src="../img/molecular/app-geometria.webp" alt="Methane in 3D with the 109.5-degree angle marked between two bonds" loading="lazy"><figcaption><strong>Geometry:</strong> the angle between the bonds is drawn (109.5° in methane)</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="case-block reveal">
+      <h2>From a prototype to any molecule</h2>
+      <aside class="postit">Teachable Machine → Gemini + PubChem: from a few molecules to any of them</aside>
+      <p>The first version used a model trained in Teachable Machine, which only recognized the molecules I had trained it with. To make it work with any formula, I connected the app to the internet: Gemini reads the handwriting and PubChem returns the molecule's real data. That first version still lives inside the app: without internet, it recognizes the 3 molecules I trained it with.</p>
+    </section>
+
+    <section class="case-block reveal">
+      <h2>Design decisions</h2>
+      <p>The camera fills the whole screen so the notebook takes center stage, and the controls sit at the bottom, within thumb reach. The data isn't just text: each card triggers a 3D visualization. Everything is connected (molecule, atom, periodic table) so you can explore without getting lost, and the text size is adjustable.</p>
+      <p>At first the app was vertical for scanning and horizontal for exploring the molecule. Turning the phone back and forth was awkward, so <span class="mark">I made the whole app horizontal</span>: it works the same way from start to finish.</p>
+    </section>
+
+    <section id="wireframes" class="reveal">
+      <h2 class="gallery-title">From wireframe to app</h2>
+      <p class="gallery-lead">I went straight to wireframes. The first version was for sorting out ideas; then I built each screen in grayscale before taking it to Unity.</p>
+      <div class="drawings wireframes">
+        <figure class="taped sheet wide"><img src="../img/molecular/proceso-v1.webp" alt="First version: loose home, camera, molecule, inventory and dictionary screens, with notes" loading="lazy"><figcaption>Version 1: for sorting out ideas, before worrying about sizes</figcaption></figure>
+        <figure class="taped sheet tall"><img src="../img/molecular/proceso-inicio.webp" alt="Home screen wireframe with the scan button and saved molecules" loading="lazy"><figcaption>Home</figcaption></figure>
+        <figure class="taped sheet tall"><img src="../img/molecular/proceso-diccionario.webp" alt="Dictionary wireframe with search and categories" loading="lazy"><figcaption>Dictionary</figcaption></figure>
+        <figure class="taped sheet"><img src="../img/molecular/proceso-ar.webp" alt="Wireframe of the methane molecule over the camera, with the info panel" loading="lazy"><figcaption>The molecule over the camera</figcaption></figure>
+        <figure class="taped sheet"><img src="../img/molecular/proceso-elemento.webp" alt="Wireframe of the sulfur card" loading="lazy"><figcaption>Element card</figcaption></figure>
+      </div>
+      <h3 class="gallery-title sub">Previous version</h3>
+      <p class="gallery-lead">Vertical for scanning and horizontal for exploring the molecule. Later I made it all horizontal.</p>
+      <div class="drawings wireframes">
+        <figure class="taped sheet tall"><img src="../img/molecular/inicio.webp" alt="Previous version: vertical camera with H2O written in the notebook" loading="lazy"><figcaption>Vertical scanning</figcaption></figure>
+        <figure class="taped sheet tall"><img src="../img/molecular/configuracion.webp" alt="Previous version: settings in portrait" loading="lazy"><figcaption>Settings</figcaption></figure>
+        <figure class="taped sheet"><img src="../img/molecular/molecula-atomo.webp" alt="Previous version: oxygen selected inside water" loading="lazy"><figcaption>The molecule, already horizontal</figcaption></figure>
+        <figure class="taped sheet"><img src="../img/molecular/tabla-periodica.webp" alt="Previous version: periodic table colored by category" loading="lazy"><figcaption>Periodic table</figcaption></figure>
+      </div>
+    </section>
+
+    <div class="bento reveal">
+      <div class="bento-text">
+        <h2>Explore and study</h2>
+        <ul>
+          <li><strong>From atom to table:</strong> tap an atom in the molecule to reach its card and its place in the periodic table.</li>
+          <li><strong>Building table:</strong> drag elements from the table to build your own molecules; the app shows the structure, the 3D model, the name and the bond type.</li>
+          <li><strong>Trends:</strong> the table is colored by electronegativity, radius or mass.</li>
+          <li><strong>Dictionary:</strong> as a concept map or as a searchable list.</li>
+          <li><strong>History:</strong> every scanned molecule is saved with the photo of the notebook.</li>
+          <li><strong>Accessibility:</strong> adjustable text size.</li>
+        </ul>
+      </div>
+      <div class="shuffle" tabindex="0" role="button" aria-label="Show the next screen">
+        <figure class="shuffle-card" data-label="Building table"><img loading="lazy" src="../img/molecular/v2-mesa.webp" alt="Building table with hydrogen peroxide: structure, 3D model and bond type, next to the periodic table"></figure>
+        <figure class="shuffle-card" data-label="Trends"><img loading="lazy" src="../img/molecular/v2-tendencias.webp" alt="Periodic table shaded in blues by electronegativity"></figure>
+        <figure class="shuffle-card" data-label="Atom properties"><img loading="lazy" src="../img/molecular/v2-atomo.webp" alt="Hydrogen selected inside methane, with atomic mass, electronegativity and radius"></figure>
+        <figure class="shuffle-card" data-label="Element card"><img loading="lazy" src="../img/molecular/v2-elemento.webp" alt="Beryllium card with its atomic model and properties"></figure>
+        <figure class="shuffle-card" data-label="Dictionary: list"><img loading="lazy" src="../img/molecular/v2-diccionario-lista.webp" alt="Dictionary as a list, with the definition of bond angle"></figure>
+        <figure class="shuffle-card" data-label="Dictionary: map"><img loading="lazy" src="../img/molecular/v2-diccionario-mapa.webp" alt="Dictionary as a concept map of chemical bonding"></figure>
+        <figure class="shuffle-card" data-label="History"><img loading="lazy" src="../img/molecular/v2-historial.webp" alt="History with the notebook photos of methane and water"></figure>
+        <figure class="shuffle-card" data-label="Settings"><img loading="lazy" src="../img/molecular/v2-configuracion.webp" alt="Settings with text size, clear history and help"></figure>
+        <span class="shuffle-label"></span>
+        <div class="shuffle-dots" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="case-grid reveal">
+      <article>
+        <h3>User testing</h3>
+        <p>I tested it with friends and family while developing it. Two of them know chemistry and helped me sketch the first concept map for the dictionary and decide which data every molecule had to show. Based on their feedback I switched picometers (pm) to ångströms (Å) and redesigned elements that looked like buttons but weren't.</p>
+      </article>
+      <article>
+        <h3>What I learned</h3>
+        <p>It was my first time programming AR from scratch, too ambitious for a thesis with little time, but the app ended up working, and along the way I learned to iterate: test, see what fails and change approach.</p>
+      </article>
+      <article>
+        <h3>What's next</h3>
+        <p>I really enjoyed making it, and I also learned that an AR project this size is a lot for one person. What I liked most was organizing the information and thinking through each screen, and that's where I want to keep going: designing apps and websites.</p>
+      </article>
+    </div>
+
+    <a class="next-project reveal" href="anfibia.html">
+      <div class="game-case" aria-hidden="true"><span class="game-case-band">Next</span><img src="../img/proyectos/anfibia-home.webp" alt="" loading="lazy"></div>
+      <div class="next-text"><span>Next project</span><strong>Revista Anfibia →</strong></div>
+    </a>
+  </main>
+
+  <footer>
+    <a class="to-top" href="#">↑ Back to top</a>
+  </footer>
+  <script src="../js/main.js?v=52"></script>
+</body>
+</html>
